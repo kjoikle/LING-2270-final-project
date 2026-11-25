@@ -1,0 +1,13 @@
+{
+  "games_scored": 430,
+  "games_with_error": 42,
+  "category_accuracy": 0.1686046511627907,
+  "full_solves": 8,
+  "full_solve_rate": 0.018604651162790697,
+  "per_level_accuracy": {
+    "yellow": 0.30930232558139537,
+    "green": 0.19069767441860466,
+    "blue": 0.11627906976744186,
+    "purple": 0.05813953488372093
+  }
+}
