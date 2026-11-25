@@ -1,0 +1,3146 @@
+[
+  {
+    "game_id": 1,
+    "num_correct": 1,
+    "per_level": {
+      "yellow": true,
+      "green": false,
+      "blue": false,
+      "purple": false
+    },
+    "per_guess": [
+      true,
+      false,
+      false,
+      false
+    ],
+    "guess": [
+      [
+        "SNOW",
+        "HAIL",
+        "RAIN",
+        "SLEET"
+      ],
+      [
+        "LEVEL",
+        "SHIFT",
+        "HEAT",
+        "RETURN"
+      ],
+      [
+        "KAYAK",
+        "JAZZ",
+        "RACECAR",
+        "MOM"
+      ],
+      [
+        "TAB",
+        "BUCKS",
+        "OPTION",
+        "NETS"
+      ]
+    ],
+    "actual": [
+      [
+        "SNOW",
+        "HAIL",
+        "RAIN",
+        "SLEET"
+      ],
+      [
+        "HEAT",
+        "BUCKS",
+        "JAZZ",
+        "NETS"
+      ],
+      [
+        "SHIFT",
+        "TAB",
+        "RETURN",
+        "OPTION"
+      ],
+      [
+        "LEVEL",
+        "KAYAK",
+        "RACECAR",
+        "MOM"
+      ]
+    ]
+  },
+  {
+    "game_id": 2,
+    "num_correct": 0,
+    "per_level": {
+      "yellow": false,
+      "green": false,
+      "blue": false,
+      "purple": false
+    },
+    "per_guess": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "guess": [
+      [
+        "PUMP",
+        "FOOT",
+        "YARD",
+        "MILE"
+      ],
+      [
+        "TIME",
+        "SEA",
+        "ARE",
+        "QUEUE"
+      ],
+      [
+        "LEAGUE",
+        "LOAFER",
+        "BOOT",
+        "SNEAKER"
+      ],
+      [
+        "WHY",
+        "US",
+        "PEOPLE",
+        "ESSENCE"
+      ]
+    ],
+    "actual": [
+      [
+        "PUMP",
+        "LOAFER",
+        "BOOT",
+        "SNEAKER"
+      ],
+      [
+        "FOOT",
+        "LEAGUE",
+        "YARD",
+        "MILE"
+      ],
+      [
+        "TIME",
+        "US",
+        "PEOPLE",
+        "ESSENCE"
+      ],
+      [
+        "SEA",
+        "WHY",
+        "ARE",
+        "QUEUE"
+      ]
+    ]
+  },
+  {
+    "game_id": 3,
+    "num_correct": 2,
+    "per_level": {
+      "yellow": true,
+      "green": false,
+      "blue": false,
+      "purple": true
+    },
+    "per_guess": [
+      true,
+      true,
+      false,
+      false
+    ],
+    "guess": [
+      [
+        "AMIGO",
+        "STOOGE",
+        "KING",
+        "TENOR"
+      ],
+      [
+        "MOUTH",
+        "NOSE",
+        "EYE",
+        "CHEEK"
+      ],
+      [
+        "LAB",
+        "CHOW",
+        "PIT",
+        "GOBBLE"
+      ],
+      [
+        "WOLF",
+        "POM",
+        "SCARF",
+        "PEKE"
+      ]
+    ],
+    "actual": [
+      [
+        "MOUTH",
+        "NOSE",
+        "EYE",
+        "CHEEK"
+      ],
+      [
+        "WOLF",
+        "CHOW",
+        "SCARF",
+        "GOBBLE"
+      ],
+      [
+        "LAB",
+        "POM",
+        "PIT",
+        "PEKE"
+      ],
+      [
+        "AMIGO",
+        "STOOGE",
+        "KING",
+        "TENOR"
+      ]
+    ]
+  },
+  {
+    "game_id": 4,
+    "num_correct": 1,
+    "per_level": {
+      "yellow": false,
+      "green": false,
+      "blue": true,
+      "purple": false
+    },
+    "per_guess": [
+      true,
+      false,
+      false,
+      false
+    ],
+    "guess": [
+      [
+        "DUST",
+        "MOP",
+        "SWEEP",
+        "VACUUM"
+      ],
+      [
+        "CATS",
+        "SPIDER",
+        "PUMA",
+        "BAT"
+      ],
+      [
+        "CAROUSEL",
+        "IRON",
+        "SUPER",
+        "CABARET"
+      ],
+      [
+        "NIKE",
+        "CHICAGO",
+        "REEBOK",
+        "ADIDAS"
+      ]
+    ],
+    "actual": [
+      [
+        "PUMA",
+        "NIKE",
+        "REEBOK",
+        "ADIDAS"
+      ],
+      [
+        "CATS",
+        "CAROUSEL",
+        "CHICAGO",
+        "CABARET"
+      ],
+      [
+        "DUST",
+        "MOP",
+        "SWEEP",
+        "VACUUM"
+      ],
+      [
+        "SPIDER",
+        "IRON",
+        "SUPER",
+        "BAT"
+      ]
+    ]
+  },
+  {
+    "game_id": 5,
+    "num_correct": 0,
+    "per_level": {
+      "yellow": false,
+      "green": false,
+      "blue": false,
+      "purple": false
+    },
+    "per_guess": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "guess": [
+      [
+        "MUSTARD",
+        "TARTAR",
+        "KETCHUP",
+        "MAYO"
+      ],
+      [
+        "PLUM",
+        "PRIME",
+        "GLUM",
+        "RELISH"
+      ],
+      [
+        "BLUE",
+        "GREEN",
+        "PEACOCK",
+        "SCARLET"
+      ],
+      [
+        "DOWN",
+        "LOW",
+        "HULU",
+        "NETFLIX"
+      ]
+    ],
+    "actual": [
+      [
+        "PRIME",
+        "PEACOCK",
+        "HULU",
+        "NETFLIX"
+      ],
+      [
+        "TARTAR",
+        "RELISH",
+        "KETCHUP",
+        "MAYO"
+      ],
+      [
+        "BLUE",
+        "GLUM",
+        "DOWN",
+        "LOW"
+      ],
+      [
+        "MUSTARD",
+        "PLUM",
+        "GREEN",
+        "SCARLET"
+      ]
+    ]
+  },
+  {
+    "game_id": 6,
+    "error": "KeyError: \"'Q-TIP' not in vocabulary\""
+  },
+  {
+    "game_id": 7,
+    "num_correct": 2,
+    "per_level": {
+      "yellow": true,
+      "green": true,
+      "blue": false,
+      "purple": false
+    },
+    "per_guess": [
+      false,
+      true,
+      false,
+      true
+    ],
+    "guess": [
+      [
+        "JOHN",
+        "JELLY",
+        "CRAY",
+        "CAN"
+      ],
+      [
+        "CUB",
+        "JOEY",
+        "CALF",
+        "KID"
+      ],
+      [
+        "STAR",
+        "SILVER",
+        "THRONE",
+        "HEAD"
+      ],
+      [
+        "KNEE",
+        "ANKLE",
+        "SHIN",
+        "THIGH"
+      ]
+    ],
+    "actual": [
+      [
+        "KNEE",
+        "ANKLE",
+        "SHIN",
+        "THIGH"
+      ],
+      [
+        "CUB",
+        "JOEY",
+        "CALF",
+        "KID"
+      ],
+      [
+        "JOHN",
+        "THRONE",
+        "HEAD",
+        "CAN"
+      ],
+      [
+        "STAR",
+        "SILVER",
+        "JELLY",
+        "CRAY"
+      ]
+    ]
+  },
+  {
+    "game_id": 8,
+    "num_correct": 1,
+    "per_level": {
+      "yellow": false,
+      "green": true,
+      "blue": false,
+      "purple": false
+    },
+    "per_guess": [
+      false,
+      true,
+      false,
+      false
+    ],
+    "guess": [
+      [
+        "LOCKSMITH",
+        "FIRE TRUCK",
+        "STOP SIGN",
+        "CRYPTOGRAPHY"
+      ],
+      [
+        "KING",
+        "TWIN",
+        "QUEEN",
+        "FULL"
+      ],
+      [
+        "PIANO",
+        "CHESS",
+        "CHECKERS",
+        "BACKGAMMON"
+      ],
+      [
+        "RUBY",
+        "FLORIDA",
+        "CHERRY",
+        "GO"
+      ]
+    ],
+    "actual": [
+      [
+        "CHESS",
+        "GO",
+        "CHECKERS",
+        "BACKGAMMON"
+      ],
+      [
+        "KING",
+        "TWIN",
+        "QUEEN",
+        "FULL"
+      ],
+      [
+        "FIRE TRUCK",
+        "RUBY",
+        "CHERRY",
+        "STOP SIGN"
+      ],
+      [
+        "LOCKSMITH",
+        "PIANO",
+        "FLORIDA",
+        "CRYPTOGRAPHY"
+      ]
+    ]
+  },
+  {
+    "game_id": 9,
+    "num_correct": 4,
+    "per_level": {
+      "yellow": true,
+      "green": true,
+      "blue": true,
+      "purple": true
+    },
+    "per_guess": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "guess": [
+      [
+        "SQUASH",
+        "CRICKET",
+        "POLO",
+        "FENCING"
+      ],
+      [
+        "TEE",
+        "TANK",
+        "CAMI",
+        "HALTER"
+      ],
+      [
+        "CARROT",
+        "CORN",
+        "ONION",
+        "BEET"
+      ],
+      [
+        "ANT",
+        "MANTIS",
+        "BEETLE",
+        "TERMITE"
+      ]
+    ],
+    "actual": [
+      [
+        "SQUASH",
+        "CRICKET",
+        "POLO",
+        "FENCING"
+      ],
+      [
+        "TEE",
+        "TANK",
+        "CAMI",
+        "HALTER"
+      ],
+      [
+        "CARROT",
+        "CORN",
+        "ONION",
+        "BEET"
+      ],
+      [
+        "ANT",
+        "MANTIS",
+        "BEETLE",
+        "TERMITE"
+      ]
+    ]
+  },
+  {
+    "game_id": 10,
+    "num_correct": 0,
+    "per_level": {
+      "yellow": false,
+      "green": false,
+      "blue": false,
+      "purple": false
+    },
+    "per_guess": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "guess": [
+      [
+        "TWINS",
+        "SCALES",
+        "DATE",
+        "TOGO"
+      ],
+      [
+        "TURKEY",
+        "GOAT",
+        "FISH",
+        "CRANE"
+      ],
+      [
+        "KIWI",
+        "ORANGE",
+        "SWALLOW",
+        "LEMON"
+      ],
+      [
+        "JORDAN",
+        "JAY",
+        "GEORGIA",
+        "CHAD"
+      ]
+    ],
+    "actual": [
+      [
+        "KIWI",
+        "ORANGE",
+        "DATE",
+        "LEMON"
+      ],
+      [
+        "JORDAN",
+        "GEORGIA",
+        "TOGO",
+        "CHAD"
+      ],
+      [
+        "TURKEY",
+        "JAY",
+        "CRANE",
+        "SWALLOW"
+      ],
+      [
+        "TWINS",
+        "GOAT",
+        "SCALES",
+        "FISH"
+      ]
+    ]
+  },
+  {
+    "game_id": 11,
+    "num_correct": 1,
+    "per_level": {
+      "yellow": false,
+      "green": false,
+      "blue": true,
+      "purple": false
+    },
+    "per_guess": [
+      false,
+      true,
+      false,
+      false
+    ],
+    "guess": [
+      [
+        "SUGAR",
+        "SWEETIE",
+        "CLOVE",
+        "HONEY"
+      ],
+      [
+        "ANGEL",
+        "BIRD",
+        "AIRPLANE",
+        "PEGASUS"
+      ],
+      [
+        "GINGER",
+        "CUMIN",
+        "CORIANDER",
+        "CARDAMOM"
+      ],
+      [
+        "BABY",
+        "BOO",
+        "SCARY",
+        "POSH"
+      ]
+    ],
+    "actual": [
+      [
+        "CUMIN",
+        "CORIANDER",
+        "CLOVE",
+        "CARDAMOM"
+      ],
+      [
+        "SUGAR",
+        "BOO",
+        "SWEETIE",
+        "HONEY"
+      ],
+      [
+        "ANGEL",
+        "BIRD",
+        "AIRPLANE",
+        "PEGASUS"
+      ],
+      [
+        "GINGER",
+        "BABY",
+        "SCARY",
+        "POSH"
+      ]
+    ]
+  },
+  {
+    "game_id": 12,
+    "num_correct": 1,
+    "per_level": {
+      "yellow": false,
+      "green": false,
+      "blue": true,
+      "purple": false
+    },
+    "per_guess": [
+      false,
+      false,
+      true,
+      false
+    ],
+    "guess": [
+      [
+        "LUST",
+        "GREED",
+        "SIN",
+        "ENVY"
+      ],
+      [
+        "PRIDE",
+        "TAN",
+        "SCHOOL",
+        "FLOCK"
+      ],
+      [
+        "SLOTH",
+        "SNAIL",
+        "LORIS",
+        "TORTOISE"
+      ],
+      [
+        "SEC",
+        "PACK",
+        "COT",
+        "POD"
+      ]
+    ],
+    "actual": [
+      [
+        "SCHOOL",
+        "PACK",
+        "FLOCK",
+        "POD"
+      ],
+      [
+        "LUST",
+        "PRIDE",
+        "GREED",
+        "ENVY"
+      ],
+      [
+        "SLOTH",
+        "SNAIL",
+        "LORIS",
+        "TORTOISE"
+      ],
+      [
+        "TAN",
+        "SEC",
+        "COT",
+        "SIN"
+      ]
+    ]
+  },
+  {
+    "game_id": 13,
+    "num_correct": 0,
+    "per_level": {
+      "yellow": false,
+      "green": false,
+      "blue": false,
+      "purple": false
+    },
+    "per_guess": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "guess": [
+      [
+        "KNEW",
+        "IOTA",
+        "SPIRIT",
+        "UNITED"
+      ],
+      [
+        "GNOME",
+        "GNAW",
+        "GNAT",
+        "GNU"
+      ],
+      [
+        "FRONTIER",
+        "NEW",
+        "BETA",
+        "VIRGIN"
+      ],
+      [
+        "DELTA",
+        "CHI",
+        "GNOCCHI",
+        "NU"
+      ]
+    ],
+    "actual": [
+      [
+        "FRONTIER",
+        "SPIRIT",
+        "VIRGIN",
+        "UNITED"
+      ],
+      [
+        "IOTA",
+        "DELTA",
+        "CHI",
+        "BETA"
+      ],
+      [
+        "GNOME",
+        "GNOCCHI",
+        "GNAW",
+        "GNAT"
+      ],
+      [
+        "KNEW",
+        "NEW",
+        "NU",
+        "GNU"
+      ]
+    ]
+  },
+  {
+    "game_id": 14,
+    "num_correct": 0,
+    "per_level": {
+      "yellow": false,
+      "green": false,
+      "blue": false,
+      "purple": false
+    },
+    "per_guess": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "guess": [
+      [
+        "CANOPY",
+        "LINK",
+        "BUNK",
+        "TRUNDLE"
+      ],
+      [
+        "PASSPORT",
+        "PILOT",
+        "ACCORD",
+        "CRASH"
+      ],
+      [
+        "MARX",
+        "SONIC",
+        "CIVIC",
+        "JONAS"
+      ],
+      [
+        "WRIGHT",
+        "MURPHY",
+        "MARIO",
+        "WARNER"
+      ]
+    ],
+    "actual": [
+      [
+        "CANOPY",
+        "MURPHY",
+        "BUNK",
+        "TRUNDLE"
+      ],
+      [
+        "MARX",
+        "WRIGHT",
+        "JONAS",
+        "WARNER"
+      ],
+      [
+        "PASSPORT",
+        "PILOT",
+        "ACCORD",
+        "CIVIC"
+      ],
+      [
+        "LINK",
+        "SONIC",
+        "CRASH",
+        "MARIO"
+      ]
+    ]
+  },
+  {
+    "game_id": 15,
+    "num_correct": 1,
+    "per_level": {
+      "yellow": false,
+      "green": true,
+      "blue": false,
+      "purple": false
+    },
+    "per_guess": [
+      false,
+      false,
+      true,
+      false
+    ],
+    "guess": [
+      [
+        "SILVER",
+        "TWEET",
+        "ROD",
+        "JONES"
+      ],
+      [
+        "SPARROW",
+        "CAW",
+        "CHIRP",
+        "CLUCK"
+      ],
+      [
+        "BROWN",
+        "PINK",
+        "VIOLET",
+        "TURQUOISE"
+      ],
+      [
+        "TACKLE",
+        "HOOK",
+        "REEL",
+        "LURE"
+      ]
+    ],
+    "actual": [
+      [
+        "TWEET",
+        "CAW",
+        "CHIRP",
+        "CLUCK"
+      ],
+      [
+        "BROWN",
+        "PINK",
+        "VIOLET",
+        "TURQUOISE"
+      ],
+      [
+        "ROD",
+        "TACKLE",
+        "REEL",
+        "LURE"
+      ],
+      [
+        "SILVER",
+        "SPARROW",
+        "HOOK",
+        "JONES"
+      ]
+    ]
+  },
+  {
+    "game_id": 16,
+    "num_correct": 1,
+    "per_level": {
+      "yellow": true,
+      "green": false,
+      "blue": false,
+      "purple": false
+    },
+    "per_guess": [
+      false,
+      true,
+      false,
+      false
+    ],
+    "guess": [
+      [
+        "BEAN",
+        "PECAN",
+        "PEANUT",
+        "CASHEW"
+      ],
+      [
+        "ESPRESSO",
+        "LATTE",
+        "AMERICANO",
+        "CAPPUCCINO"
+      ],
+      [
+        "ALMOND",
+        "EMERALD",
+        "OLIVE",
+        "WALNUT"
+      ],
+      [
+        "FOREST",
+        "CLEAN",
+        "KELLY",
+        "FOX"
+      ]
+    ],
+    "actual": [
+      [
+        "ESPRESSO",
+        "LATTE",
+        "AMERICANO",
+        "CAPPUCCINO"
+      ],
+      [
+        "ALMOND",
+        "PECAN",
+        "WALNUT",
+        "CASHEW"
+      ],
+      [
+        "FOREST",
+        "KELLY",
+        "EMERALD",
+        "OLIVE"
+      ],
+      [
+        "BEAN",
+        "CLEAN",
+        "PEANUT",
+        "FOX"
+      ]
+    ]
+  },
+  {
+    "game_id": 17,
+    "num_correct": 0,
+    "per_level": {
+      "yellow": false,
+      "green": false,
+      "blue": false,
+      "purple": false
+    },
+    "per_guess": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "guess": [
+      [
+        "TIDE",
+        "GAIN",
+        "ERA",
+        "ACUTE"
+      ],
+      [
+        "BERMUDA",
+        "STERN",
+        "PORT",
+        "STARBOARD"
+      ],
+      [
+        "SCARF",
+        "ASCOT",
+        "BOW",
+        "BOLO"
+      ],
+      [
+        "LOVE",
+        "RIGHT",
+        "TIE",
+        "ALL"
+      ]
+    ],
+    "actual": [
+      [
+        "SCARF",
+        "ASCOT",
+        "BOLO",
+        "TIE"
+      ],
+      [
+        "STERN",
+        "BOW",
+        "PORT",
+        "STARBOARD"
+      ],
+      [
+        "TIDE",
+        "GAIN",
+        "ERA",
+        "ALL"
+      ],
+      [
+        "BERMUDA",
+        "LOVE",
+        "RIGHT",
+        "ACUTE"
+      ]
+    ]
+  },
+  {
+    "game_id": 18,
+    "num_correct": 0,
+    "per_level": {
+      "yellow": false,
+      "green": false,
+      "blue": false,
+      "purple": false
+    },
+    "per_guess": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "guess": [
+      [
+        "GREY",
+        "RIBBON",
+        "TRI",
+        "BROWN"
+      ],
+      [
+        "CUP",
+        "MEDAL",
+        "COMMANDER",
+        "TROPHY"
+      ],
+      [
+        "BILL",
+        "BEAR",
+        "HOUSE",
+        "HOWSER"
+      ],
+      [
+        "QUAD",
+        "LAT",
+        "QUINN",
+        "PEC"
+      ]
+    ],
+    "actual": [
+      [
+        "QUAD",
+        "LAT",
+        "TRI",
+        "PEC"
+      ],
+      [
+        "CUP",
+        "RIBBON",
+        "MEDAL",
+        "TROPHY"
+      ],
+      [
+        "GREY",
+        "HOUSE",
+        "QUINN",
+        "HOWSER"
+      ],
+      [
+        "BILL",
+        "BEAR",
+        "COMMANDER",
+        "BROWN"
+      ]
+    ]
+  },
+  {
+    "game_id": 19,
+    "num_correct": 2,
+    "per_level": {
+      "yellow": false,
+      "green": false,
+      "blue": true,
+      "purple": true
+    },
+    "per_guess": [
+      false,
+      true,
+      true,
+      false
+    ],
+    "guess": [
+      [
+        "CREAM",
+        "GARLIC",
+        "EGGSHELL",
+        "VANILLA"
+      ],
+      [
+        "PORK",
+        "BEEF",
+        "POULTRY",
+        "VENISON"
+      ],
+      [
+        "ROW",
+        "SPAT",
+        "TIFF",
+        "QUARREL"
+      ],
+      [
+        "MIRROR",
+        "STAKE",
+        "IVORY",
+        "CRUCIFIX"
+      ]
+    ],
+    "actual": [
+      [
+        "CREAM",
+        "EGGSHELL",
+        "VANILLA",
+        "IVORY"
+      ],
+      [
+        "GARLIC",
+        "MIRROR",
+        "STAKE",
+        "CRUCIFIX"
+      ],
+      [
+        "PORK",
+        "BEEF",
+        "POULTRY",
+        "VENISON"
+      ],
+      [
+        "ROW",
+        "SPAT",
+        "TIFF",
+        "QUARREL"
+      ]
+    ]
+  },
+  {
+    "game_id": 20,
+    "num_correct": 0,
+    "per_level": {
+      "yellow": false,
+      "green": false,
+      "blue": false,
+      "purple": false
+    },
+    "per_guess": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "guess": [
+      [
+        "KING",
+        "DUKE",
+        "EARL",
+        "PRINCE"
+      ],
+      [
+        "OAT",
+        "RICE",
+        "BARLEY",
+        "RYE"
+      ],
+      [
+        "STONE",
+        "BROWN",
+        "SPELT",
+        "BARON"
+      ],
+      [
+        "BONG",
+        "FORD",
+        "LEE",
+        "HOWARD"
+      ]
+    ],
+    "actual": [
+      [
+        "OAT",
+        "BARLEY",
+        "SPELT",
+        "RYE"
+      ],
+      [
+        "KING",
+        "EARL",
+        "BARON",
+        "PRINCE"
+      ],
+      [
+        "RICE",
+        "DUKE",
+        "BROWN",
+        "HOWARD"
+      ],
+      [
+        "STONE",
+        "BONG",
+        "FORD",
+        "LEE"
+      ]
+    ]
+  },
+  {
+    "game_id": 21,
+    "num_correct": 2,
+    "per_level": {
+      "yellow": true,
+      "green": true,
+      "blue": false,
+      "purple": false
+    },
+    "per_guess": [
+      true,
+      false,
+      false,
+      true
+    ],
+    "guess": [
+      [
+        "OPERA",
+        "SAFARI",
+        "CHROME",
+        "EDGE"
+      ],
+      [
+        "BABY",
+        "WAYNE",
+        "MEG",
+        "JON"
+      ],
+      [
+        "JO",
+        "KIM",
+        "BETH",
+        "AMY"
+      ],
+      [
+        "POP",
+        "RAP",
+        "JAZZ",
+        "PUNK"
+      ]
+    ],
+    "actual": [
+      [
+        "POP",
+        "RAP",
+        "JAZZ",
+        "PUNK"
+      ],
+      [
+        "OPERA",
+        "SAFARI",
+        "CHROME",
+        "EDGE"
+      ],
+      [
+        "JO",
+        "MEG",
+        "BETH",
+        "AMY"
+      ],
+      [
+        "BABY",
+        "WAYNE",
+        "KIM",
+        "JON"
+      ]
+    ]
+  },
+  {
+    "game_id": 22,
+    "num_correct": 1,
+    "per_level": {
+      "yellow": true,
+      "green": false,
+      "blue": false,
+      "purple": false
+    },
+    "per_guess": [
+      false,
+      false,
+      true,
+      false
+    ],
+    "guess": [
+      [
+        "BITE",
+        "MUZZLE",
+        "SNOUT",
+        "BEAK"
+      ],
+      [
+        "STOP",
+        "TRUNK",
+        "YIELD",
+        "ASLEEP"
+      ],
+      [
+        "BOXER",
+        "HUSKY",
+        "DALMATIAN",
+        "POODLE"
+      ],
+      [
+        "WAVE",
+        "BARRIER",
+        "DETOUR",
+        "SLOW"
+      ]
+    ],
+    "actual": [
+      [
+        "BOXER",
+        "HUSKY",
+        "DALMATIAN",
+        "POODLE"
+      ],
+      [
+        "TRUNK",
+        "MUZZLE",
+        "SNOUT",
+        "BEAK"
+      ],
+      [
+        "STOP",
+        "YIELD",
+        "DETOUR",
+        "SLOW"
+      ],
+      [
+        "BITE",
+        "WAVE",
+        "BARRIER",
+        "ASLEEP"
+      ]
+    ]
+  },
+  {
+    "game_id": 23,
+    "error": "KeyError: \"'MASHED POTATO' not in vocabulary\""
+  },
+  {
+    "game_id": 24,
+    "num_correct": 1,
+    "per_level": {
+      "yellow": false,
+      "green": false,
+      "blue": true,
+      "purple": false
+    },
+    "per_guess": [
+      false,
+      false,
+      true,
+      false
+    ],
+    "guess": [
+      [
+        "MILKY WAY",
+        "U",
+        "WII",
+        "DREAMCAST"
+      ],
+      [
+        "GENESIS",
+        "SUM",
+        "BOUNTY",
+        "HEATH"
+      ],
+      [
+        "HAMMER",
+        "ANVIL",
+        "STIRRUP",
+        "COCHLEA"
+      ],
+      [
+        "SWITCH",
+        "MAROON",
+        "CRUNCH",
+        "BLINK"
+      ]
+    ],
+    "actual": [
+      [
+        "MILKY WAY",
+        "BOUNTY",
+        "CRUNCH",
+        "HEATH"
+      ],
+      [
+        "GENESIS",
+        "SWITCH",
+        "WII",
+        "DREAMCAST"
+      ],
+      [
+        "HAMMER",
+        "ANVIL",
+        "STIRRUP",
+        "COCHLEA"
+      ],
+      [
+        "SUM",
+        "MAROON",
+        "U",
+        "BLINK"
+      ]
+    ]
+  },
+  {
+    "game_id": 25,
+    "num_correct": 2,
+    "per_level": {
+      "yellow": true,
+      "green": true,
+      "blue": false,
+      "purple": false
+    },
+    "per_guess": [
+      true,
+      false,
+      true,
+      false
+    ],
+    "guess": [
+      [
+        "MOUSSE",
+        "FLAN",
+        "TIRAMISU",
+        "CHEESECAKE"
+      ],
+      [
+        "WALRUS",
+        "ELEPHANT",
+        "HIPPO",
+        "WARTHOG"
+      ],
+      [
+        "FUDGE",
+        "SHOOT",
+        "HECK",
+        "DARN"
+      ],
+      [
+        "HORSESHOE",
+        "PENCIL",
+        "NARWHAL",
+        "HANDLEBAR"
+      ]
+    ],
+    "actual": [
+      [
+        "MOUSSE",
+        "FLAN",
+        "TIRAMISU",
+        "CHEESECAKE"
+      ],
+      [
+        "FUDGE",
+        "SHOOT",
+        "HECK",
+        "DARN"
+      ],
+      [
+        "ELEPHANT",
+        "NARWHAL",
+        "HIPPO",
+        "WARTHOG"
+      ],
+      [
+        "WALRUS",
+        "HORSESHOE",
+        "PENCIL",
+        "HANDLEBAR"
+      ]
+    ]
+  },
+  {
+    "game_id": 26,
+    "num_correct": 1,
+    "per_level": {
+      "yellow": false,
+      "green": true,
+      "blue": false,
+      "purple": false
+    },
+    "per_guess": [
+      false,
+      true,
+      false,
+      false
+    ],
+    "guess": [
+      [
+        "PETTY",
+        "CRUISE",
+        "LIVID",
+        "WAITS"
+      ],
+      [
+        "PARROT",
+        "MIMIC",
+        "ECHO",
+        "COPY"
+      ],
+      [
+        "POLAND",
+        "MIX",
+        "MILD",
+        "DILL"
+      ],
+      [
+        "HOLLAND",
+        "GREECE",
+        "PORTUGAL",
+        "DENMARK"
+      ]
+    ],
+    "actual": [
+      [
+        "POLAND",
+        "GREECE",
+        "PORTUGAL",
+        "DENMARK"
+      ],
+      [
+        "PARROT",
+        "MIMIC",
+        "ECHO",
+        "COPY"
+      ],
+      [
+        "PETTY",
+        "CRUISE",
+        "HOLLAND",
+        "WAITS"
+      ],
+      [
+        "MIX",
+        "MILD",
+        "LIVID",
+        "DILL"
+      ]
+    ]
+  },
+  {
+    "game_id": 27,
+    "num_correct": 1,
+    "per_level": {
+      "yellow": false,
+      "green": true,
+      "blue": false,
+      "purple": false
+    },
+    "per_guess": [
+      true,
+      false,
+      false,
+      false
+    ],
+    "guess": [
+      [
+        "HEART",
+        "KIDNEY",
+        "LIVER",
+        "LUNG"
+      ],
+      [
+        "BERET",
+        "FEZ",
+        "JACKET",
+        "FEDORA"
+      ],
+      [
+        "SPINE",
+        "ASS",
+        "COVER",
+        "PAGE"
+      ],
+      [
+        "POT",
+        "BOWLER",
+        "RABBIT",
+        "KNIFE"
+      ]
+    ],
+    "actual": [
+      [
+        "BERET",
+        "FEZ",
+        "BOWLER",
+        "FEDORA"
+      ],
+      [
+        "HEART",
+        "KIDNEY",
+        "LIVER",
+        "LUNG"
+      ],
+      [
+        "SPINE",
+        "JACKET",
+        "COVER",
+        "PAGE"
+      ],
+      [
+        "POT",
+        "ASS",
+        "RABBIT",
+        "KNIFE"
+      ]
+    ]
+  },
+  {
+    "game_id": 28,
+    "num_correct": 2,
+    "per_level": {
+      "yellow": false,
+      "green": false,
+      "blue": true,
+      "purple": true
+    },
+    "per_guess": [
+      true,
+      false,
+      true,
+      false
+    ],
+    "guess": [
+      [
+        "COCONUT",
+        "BANANA",
+        "MANGO",
+        "PINEAPPLE"
+      ],
+      [
+        "ZIP",
+        "DOC",
+        "GIF",
+        "PDF"
+      ],
+      [
+        "PENGUIN",
+        "KIWI",
+        "EMU",
+        "OSTRICH"
+      ],
+      [
+        "HAPPY",
+        "TIFF",
+        "GRUMPY",
+        "BASHFUL"
+      ]
+    ],
+    "actual": [
+      [
+        "DOC",
+        "HAPPY",
+        "GRUMPY",
+        "BASHFUL"
+      ],
+      [
+        "ZIP",
+        "TIFF",
+        "GIF",
+        "PDF"
+      ],
+      [
+        "PENGUIN",
+        "KIWI",
+        "EMU",
+        "OSTRICH"
+      ],
+      [
+        "COCONUT",
+        "BANANA",
+        "MANGO",
+        "PINEAPPLE"
+      ]
+    ]
+  },
+  {
+    "game_id": 29,
+    "num_correct": 2,
+    "per_level": {
+      "yellow": true,
+      "green": true,
+      "blue": false,
+      "purple": false
+    },
+    "per_guess": [
+      false,
+      true,
+      false,
+      true
+    ],
+    "guess": [
+      [
+        "SKATE",
+        "ALLEY",
+        "COOL",
+        "LAP"
+      ],
+      [
+        "ADD",
+        "DIVIDE",
+        "SUBTRACT",
+        "MULTIPLY"
+      ],
+      [
+        "COPY",
+        "TANG",
+        "SOLE",
+        "TETRA"
+      ],
+      [
+        "FLY",
+        "MOTH",
+        "GNAT",
+        "WASP"
+      ]
+    ],
+    "actual": [
+      [
+        "FLY",
+        "MOTH",
+        "GNAT",
+        "WASP"
+      ],
+      [
+        "ADD",
+        "DIVIDE",
+        "SUBTRACT",
+        "MULTIPLY"
+      ],
+      [
+        "SKATE",
+        "TANG",
+        "SOLE",
+        "TETRA"
+      ],
+      [
+        "COPY",
+        "ALLEY",
+        "COOL",
+        "LAP"
+      ]
+    ]
+  },
+  {
+    "game_id": 30,
+    "num_correct": 0,
+    "per_level": {
+      "yellow": false,
+      "green": false,
+      "blue": false,
+      "purple": false
+    },
+    "per_guess": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "guess": [
+      [
+        "SPIRAL",
+        "SHELL",
+        "THEM",
+        "WRIST"
+      ],
+      [
+        "HIP",
+        "ELBOW",
+        "KNEE",
+        "SHOULDER"
+      ],
+      [
+        "MOTHER",
+        "AIRPLANE",
+        "OKLAHOMA",
+        "PACKER"
+      ],
+      [
+        "RAVEN",
+        "COWBOY",
+        "BOWTIE",
+        "BRONCO"
+      ]
+    ],
+    "actual": [
+      [
+        "RAVEN",
+        "COWBOY",
+        "PACKER",
+        "BRONCO"
+      ],
+      [
+        "SPIRAL",
+        "ELBOW",
+        "SHELL",
+        "BOWTIE"
+      ],
+      [
+        "HIP",
+        "KNEE",
+        "SHOULDER",
+        "WRIST"
+      ],
+      [
+        "MOTHER",
+        "AIRPLANE",
+        "OKLAHOMA",
+        "THEM"
+      ]
+    ]
+  },
+  {
+    "game_id": 31,
+    "num_correct": 1,
+    "per_level": {
+      "yellow": true,
+      "green": false,
+      "blue": false,
+      "purple": false
+    },
+    "per_guess": [
+      false,
+      false,
+      true,
+      false
+    ],
+    "guess": [
+      [
+        "PAD",
+        "LIMA",
+        "POLISH",
+        "MAC"
+      ],
+      [
+        "CONE",
+        "PYRAMID",
+        "CUBE",
+        "POD"
+      ],
+      [
+        "TOMATO",
+        "PEPPER",
+        "CUCUMBER",
+        "EGGPLANT"
+      ],
+      [
+        "PHONE",
+        "MOBILE",
+        "JOB",
+        "SPHERE"
+      ]
+    ],
+    "actual": [
+      [
+        "TOMATO",
+        "PEPPER",
+        "CUCUMBER",
+        "EGGPLANT"
+      ],
+      [
+        "CONE",
+        "PYRAMID",
+        "CUBE",
+        "SPHERE"
+      ],
+      [
+        "PAD",
+        "PHONE",
+        "MAC",
+        "POD"
+      ],
+      [
+        "LIMA",
+        "POLISH",
+        "MOBILE",
+        "JOB"
+      ]
+    ]
+  },
+  {
+    "game_id": 32,
+    "num_correct": 0,
+    "per_level": {
+      "yellow": false,
+      "green": false,
+      "blue": false,
+      "purple": false
+    },
+    "per_guess": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "guess": [
+      [
+        "SOLE",
+        "TROUBLE",
+        "HUNT",
+        "RISK"
+      ],
+      [
+        "CEMENT",
+        "SOUL",
+        "BOND",
+        "BAND"
+      ],
+      [
+        "SMART",
+        "SORRY",
+        "RYAN",
+        "CLUE"
+      ],
+      [
+        "TONGUE",
+        "LACE",
+        "HEEL",
+        "DUCKIE"
+      ]
+    ],
+    "actual": [
+      [
+        "SOLE",
+        "TONGUE",
+        "LACE",
+        "HEEL"
+      ],
+      [
+        "TROUBLE",
+        "SORRY",
+        "CLUE",
+        "RISK"
+      ],
+      [
+        "HUNT",
+        "SMART",
+        "BOND",
+        "RYAN"
+      ],
+      [
+        "CEMENT",
+        "SOUL",
+        "BAND",
+        "DUCKIE"
+      ]
+    ]
+  },
+  {
+    "game_id": 33,
+    "num_correct": 0,
+    "per_level": {
+      "yellow": false,
+      "green": false,
+      "blue": false,
+      "purple": false
+    },
+    "per_guess": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "guess": [
+      [
+        "TUG",
+        "CLUB",
+        "FERRY",
+        "YACHT"
+      ],
+      [
+        "CHUCK",
+        "SHANK",
+        "LOIN",
+        "MELT"
+      ],
+      [
+        "JUNK",
+        "SUB",
+        "CUBAN",
+        "JOSH"
+      ],
+      [
+        "ROB",
+        "FLANK",
+        "SUE",
+        "ROUND"
+      ]
+    ],
+    "actual": [
+      [
+        "TUG",
+        "JUNK",
+        "FERRY",
+        "YACHT"
+      ],
+      [
+        "CLUB",
+        "SUB",
+        "CUBAN",
+        "MELT"
+      ],
+      [
+        "SHANK",
+        "FLANK",
+        "LOIN",
+        "ROUND"
+      ],
+      [
+        "CHUCK",
+        "ROB",
+        "SUE",
+        "JOSH"
+      ]
+    ]
+  },
+  {
+    "game_id": 34,
+    "num_correct": 1,
+    "per_level": {
+      "yellow": true,
+      "green": false,
+      "blue": false,
+      "purple": false
+    },
+    "per_guess": [
+      false,
+      false,
+      true,
+      false
+    ],
+    "guess": [
+      [
+        "ROCK",
+        "FUNK",
+        "SOUL",
+        "BLUES"
+      ],
+      [
+        "BUCK",
+        "SHOOT",
+        "BULL",
+        "BOAR"
+      ],
+      [
+        "BOUQUET",
+        "SCENT",
+        "FRAGRANCE",
+        "AROMA"
+      ],
+      [
+        "COUNTRY",
+        "JACK",
+        "SCISSORS",
+        "PAPER"
+      ]
+    ],
+    "actual": [
+      [
+        "BOUQUET",
+        "SCENT",
+        "FRAGRANCE",
+        "AROMA"
+      ],
+      [
+        "FUNK",
+        "COUNTRY",
+        "SOUL",
+        "BLUES"
+      ],
+      [
+        "ROCK",
+        "SHOOT",
+        "SCISSORS",
+        "PAPER"
+      ],
+      [
+        "BUCK",
+        "BULL",
+        "JACK",
+        "BOAR"
+      ]
+    ]
+  },
+  {
+    "game_id": 35,
+    "num_correct": 1,
+    "per_level": {
+      "yellow": false,
+      "green": false,
+      "blue": true,
+      "purple": false
+    },
+    "per_guess": [
+      false,
+      false,
+      true,
+      false
+    ],
+    "guess": [
+      [
+        "NICKEL",
+        "TIN",
+        "IRON",
+        "ZINC"
+      ],
+      [
+        "HALF",
+        "QUARTER",
+        "NECK",
+        "LEAD"
+      ],
+      [
+        "HORSESHOE",
+        "RAINBOW",
+        "CLOVER",
+        "MOON"
+      ],
+      [
+        "PENNY",
+        "SO",
+        "AGAIN",
+        "DIME"
+      ]
+    ],
+    "actual": [
+      [
+        "NICKEL",
+        "QUARTER",
+        "PENNY",
+        "DIME"
+      ],
+      [
+        "TIN",
+        "LEAD",
+        "IRON",
+        "ZINC"
+      ],
+      [
+        "HORSESHOE",
+        "RAINBOW",
+        "CLOVER",
+        "MOON"
+      ],
+      [
+        "HALF",
+        "NECK",
+        "SO",
+        "AGAIN"
+      ]
+    ]
+  },
+  {
+    "game_id": 36,
+    "error": "KeyError: \"'MOLE RAT' not in vocabulary\""
+  },
+  {
+    "game_id": 37,
+    "num_correct": 0,
+    "per_level": {
+      "yellow": false,
+      "green": false,
+      "blue": false,
+      "purple": false
+    },
+    "per_guess": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "guess": [
+      [
+        "SPOKE",
+        "MOVE",
+        "CHAIN",
+        "MALT"
+      ],
+      [
+        "CUB",
+        "DOLPHIN",
+        "OTTER",
+        "MANATEE"
+      ],
+      [
+        "SEAL",
+        "HAWK",
+        "PEDDLE",
+        "VEND"
+      ],
+      [
+        "CHIN",
+        "SADDLE",
+        "BRAKE",
+        "TONG"
+      ]
+    ],
+    "actual": [
+      [
+        "SEAL",
+        "DOLPHIN",
+        "OTTER",
+        "MANATEE"
+      ],
+      [
+        "SPOKE",
+        "CHAIN",
+        "SADDLE",
+        "BRAKE"
+      ],
+      [
+        "MOVE",
+        "HAWK",
+        "PEDDLE",
+        "VEND"
+      ],
+      [
+        "CUB",
+        "CHIN",
+        "MALT",
+        "TONG"
+      ]
+    ]
+  },
+  {
+    "game_id": 38,
+    "num_correct": 1,
+    "per_level": {
+      "yellow": false,
+      "green": true,
+      "blue": false,
+      "purple": false
+    },
+    "per_guess": [
+      true,
+      false,
+      false,
+      false
+    ],
+    "guess": [
+      [
+        "MOUNTAIN",
+        "VALLEY",
+        "CANYON",
+        "PLATEAU"
+      ],
+      [
+        "ELM",
+        "OAK",
+        "POPLAR",
+        "CEDAR"
+      ],
+      [
+        "ONION",
+        "POPPY",
+        "SESAME",
+        "ASH"
+      ],
+      [
+        "JUMP",
+        "PLAIN",
+        "FEAR",
+        "EVERYTHING"
+      ]
+    ],
+    "actual": [
+      [
+        "OAK",
+        "POPLAR",
+        "ASH",
+        "CEDAR"
+      ],
+      [
+        "MOUNTAIN",
+        "VALLEY",
+        "CANYON",
+        "PLATEAU"
+      ],
+      [
+        "ONION",
+        "PLAIN",
+        "POPPY",
+        "EVERYTHING"
+      ],
+      [
+        "ELM",
+        "JUMP",
+        "SESAME",
+        "FEAR"
+      ]
+    ]
+  },
+  {
+    "game_id": 39,
+    "num_correct": 0,
+    "per_level": {
+      "yellow": false,
+      "green": false,
+      "blue": false,
+      "purple": false
+    },
+    "per_guess": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "guess": [
+      [
+        "PEPPER",
+        "MOLE",
+        "CROP",
+        "NO"
+      ],
+      [
+        "WATCH",
+        "NEWTON",
+        "HERTZ",
+        "J"
+      ],
+      [
+        "BOB",
+        "EVIL",
+        "PIXIE",
+        "SHAG"
+      ],
+      [
+        "SECOND",
+        "CLOCK",
+        "SUNDIAL",
+        "HOURGLASS"
+      ]
+    ],
+    "actual": [
+      [
+        "WATCH",
+        "CLOCK",
+        "SUNDIAL",
+        "HOURGLASS"
+      ],
+      [
+        "BOB",
+        "CROP",
+        "PIXIE",
+        "SHAG"
+      ],
+      [
+        "MOLE",
+        "SECOND",
+        "NEWTON",
+        "HERTZ"
+      ],
+      [
+        "PEPPER",
+        "EVIL",
+        "NO",
+        "J"
+      ]
+    ]
+  },
+  {
+    "game_id": 40,
+    "error": "KeyError: \"'CAT EYE' not in vocabulary\""
+  },
+  {
+    "game_id": 41,
+    "num_correct": 0,
+    "per_level": {
+      "yellow": false,
+      "green": false,
+      "blue": false,
+      "purple": false
+    },
+    "per_guess": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "guess": [
+      [
+        "FIJI",
+        "MUD",
+        "PALAU",
+        "LUCKY"
+      ],
+      [
+        "POP",
+        "VOSS",
+        "DASANI",
+        "EVIAN"
+      ],
+      [
+        "JOE",
+        "BREW",
+        "TONY",
+        "JAVA"
+      ],
+      [
+        "SAM",
+        "JAPAN",
+        "CUBA",
+        "MALTA"
+      ]
+    ],
+    "actual": [
+      [
+        "FIJI",
+        "VOSS",
+        "DASANI",
+        "EVIAN"
+      ],
+      [
+        "MUD",
+        "JOE",
+        "BREW",
+        "JAVA"
+      ],
+      [
+        "PALAU",
+        "JAPAN",
+        "CUBA",
+        "MALTA"
+      ],
+      [
+        "POP",
+        "SAM",
+        "TONY",
+        "LUCKY"
+      ]
+    ]
+  },
+  {
+    "game_id": 42,
+    "num_correct": 0,
+    "per_level": {
+      "yellow": false,
+      "green": false,
+      "blue": false,
+      "purple": false
+    },
+    "per_guess": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "guess": [
+      [
+        "DASH",
+        "PERIOD",
+        "RACE",
+        "SPRINT"
+      ],
+      [
+        "MASK",
+        "HOUSE",
+        "BOLT",
+        "TANK"
+      ],
+      [
+        "JUNGLE",
+        "SNORKEL",
+        "FINS",
+        "DOJA"
+      ],
+      [
+        "HYPHEN",
+        "FAT",
+        "COLON",
+        "COMMA"
+      ]
+    ],
+    "actual": [
+      [
+        "MASK",
+        "SNORKEL",
+        "TANK",
+        "FINS"
+      ],
+      [
+        "PERIOD",
+        "HYPHEN",
+        "COLON",
+        "COMMA"
+      ],
+      [
+        "DASH",
+        "BOLT",
+        "RACE",
+        "SPRINT"
+      ],
+      [
+        "JUNGLE",
+        "HOUSE",
+        "FAT",
+        "DOJA"
+      ]
+    ]
+  },
+  {
+    "game_id": 43,
+    "num_correct": 1,
+    "per_level": {
+      "yellow": true,
+      "green": false,
+      "blue": false,
+      "purple": false
+    },
+    "per_guess": [
+      false,
+      true,
+      false,
+      false
+    ],
+    "guess": [
+      [
+        "CANARY",
+        "SCHOOL BUS",
+        "BOOBY",
+        "BEASTIE"
+      ],
+      [
+        "IRATE",
+        "FURIOUS",
+        "LIVID",
+        "INCENSED"
+      ],
+      [
+        "LOST",
+        "BANANA",
+        "SUNFLOWER",
+        "HARDY"
+      ],
+      [
+        "BEACH",
+        "GULL",
+        "PELICAN",
+        "PUFFIN"
+      ]
+    ],
+    "actual": [
+      [
+        "IRATE",
+        "FURIOUS",
+        "LIVID",
+        "INCENSED"
+      ],
+      [
+        "CANARY",
+        "SCHOOL BUS",
+        "BANANA",
+        "SUNFLOWER"
+      ],
+      [
+        "GULL",
+        "BOOBY",
+        "PELICAN",
+        "PUFFIN"
+      ],
+      [
+        "LOST",
+        "BEACH",
+        "BEASTIE",
+        "HARDY"
+      ]
+    ]
+  },
+  {
+    "game_id": 44,
+    "num_correct": 0,
+    "per_level": {
+      "yellow": false,
+      "green": false,
+      "blue": false,
+      "purple": false
+    },
+    "per_guess": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "guess": [
+      [
+        "SOLID",
+        "SLATE",
+        "TRASH",
+        "ROUT"
+      ],
+      [
+        "PASTE",
+        "SHELLAC",
+        "STALE",
+        "COPY"
+      ],
+      [
+        "TESLA",
+        "PLASMA",
+        "GAS",
+        "LIQUID"
+      ],
+      [
+        "CUT",
+        "CRUSH",
+        "UNDO",
+        "LEAST"
+      ]
+    ],
+    "actual": [
+      [
+        "SOLID",
+        "PLASMA",
+        "GAS",
+        "LIQUID"
+      ],
+      [
+        "PASTE",
+        "CUT",
+        "UNDO",
+        "COPY"
+      ],
+      [
+        "TRASH",
+        "CRUSH",
+        "SHELLAC",
+        "ROUT"
+      ],
+      [
+        "SLATE",
+        "TESLA",
+        "STALE",
+        "LEAST"
+      ]
+    ]
+  },
+  {
+    "game_id": 45,
+    "num_correct": 1,
+    "per_level": {
+      "yellow": true,
+      "green": false,
+      "blue": false,
+      "purple": false
+    },
+    "per_guess": [
+      true,
+      false,
+      false,
+      false
+    ],
+    "guess": [
+      [
+        "PLANE",
+        "BOAT",
+        "CAR",
+        "TRAIN"
+      ],
+      [
+        "SUN",
+        "DAY",
+        "OUTBACK",
+        "SABBATH"
+      ],
+      [
+        "THUNDER",
+        "FLOYD",
+        "KING",
+        "MAGIC"
+      ],
+      [
+        "SONIC",
+        "STRIPES",
+        "CHECKERS",
+        "SUBWAY"
+      ]
+    ],
+    "actual": [
+      [
+        "PLANE",
+        "BOAT",
+        "CAR",
+        "TRAIN"
+      ],
+      [
+        "SUN",
+        "THUNDER",
+        "KING",
+        "MAGIC"
+      ],
+      [
+        "SONIC",
+        "CHECKERS",
+        "SUBWAY",
+        "OUTBACK"
+      ],
+      [
+        "DAY",
+        "STRIPES",
+        "FLOYD",
+        "SABBATH"
+      ]
+    ]
+  },
+  {
+    "game_id": 46,
+    "num_correct": 0,
+    "per_level": {
+      "yellow": false,
+      "green": false,
+      "blue": false,
+      "purple": false
+    },
+    "per_guess": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "guess": [
+      [
+        "HURRICANE",
+        "CYCLONE",
+        "TORNADO",
+        "SQUALL"
+      ],
+      [
+        "CHICAGO",
+        "MANHATTAN",
+        "PHILADELPHIA",
+        "BLIZZARD"
+      ],
+      [
+        "W",
+        "RIO",
+        "MUNICH",
+        "ELLE"
+      ],
+      [
+        "GLAMOUR",
+        "COSMOPOLITAN",
+        "ALLURE",
+        "SCREWDRIVER"
+      ]
+    ],
+    "actual": [
+      [
+        "CHICAGO",
+        "PHILADELPHIA",
+        "RIO",
+        "MUNICH"
+      ],
+      [
+        "W",
+        "GLAMOUR",
+        "ALLURE",
+        "ELLE"
+      ],
+      [
+        "CYCLONE",
+        "TORNADO",
+        "SQUALL",
+        "BLIZZARD"
+      ],
+      [
+        "HURRICANE",
+        "MANHATTAN",
+        "COSMOPOLITAN",
+        "SCREWDRIVER"
+      ]
+    ]
+  },
+  {
+    "game_id": 47,
+    "num_correct": 1,
+    "per_level": {
+      "yellow": true,
+      "green": false,
+      "blue": false,
+      "purple": false
+    },
+    "per_guess": [
+      false,
+      false,
+      true,
+      false
+    ],
+    "guess": [
+      [
+        "TREE",
+        "LOTUS",
+        "CHA",
+        "NAE"
+      ],
+      [
+        "GECKO",
+        "IGUANA",
+        "COBRA",
+        "CHAMELEON"
+      ],
+      [
+        "FOREST",
+        "DESERT",
+        "TUNDRA",
+        "GRASSLAND"
+      ],
+      [
+        "GO",
+        "MONITOR",
+        "CAN",
+        "WARRIOR"
+      ]
+    ],
+    "actual": [
+      [
+        "FOREST",
+        "DESERT",
+        "TUNDRA",
+        "GRASSLAND"
+      ],
+      [
+        "GECKO",
+        "MONITOR",
+        "IGUANA",
+        "CHAMELEON"
+      ],
+      [
+        "TREE",
+        "LOTUS",
+        "COBRA",
+        "WARRIOR"
+      ],
+      [
+        "GO",
+        "CAN",
+        "CHA",
+        "NAE"
+      ]
+    ]
+  },
+  {
+    "game_id": 48,
+    "num_correct": 1,
+    "per_level": {
+      "yellow": true,
+      "green": false,
+      "blue": false,
+      "purple": false
+    },
+    "per_guess": [
+      false,
+      false,
+      true,
+      false
+    ],
+    "guess": [
+      [
+        "RIB",
+        "SCAR",
+        "NEEDLE",
+        "STITCH"
+      ],
+      [
+        "SPECTER",
+        "GENIE",
+        "GHOST",
+        "PHANTOM"
+      ],
+      [
+        "TWEED",
+        "LINEN",
+        "DENIM",
+        "CORDUROY"
+      ],
+      [
+        "SPIRIT",
+        "BEAST",
+        "POKE",
+        "TEASE"
+      ]
+    ],
+    "actual": [
+      [
+        "TWEED",
+        "LINEN",
+        "DENIM",
+        "CORDUROY"
+      ],
+      [
+        "SPECTER",
+        "SPIRIT",
+        "GHOST",
+        "PHANTOM"
+      ],
+      [
+        "RIB",
+        "NEEDLE",
+        "POKE",
+        "TEASE"
+      ],
+      [
+        "SCAR",
+        "BEAST",
+        "STITCH",
+        "GENIE"
+      ]
+    ]
+  },
+  {
+    "game_id": 49,
+    "num_correct": 2,
+    "per_level": {
+      "yellow": false,
+      "green": true,
+      "blue": true,
+      "purple": false
+    },
+    "per_guess": [
+      true,
+      false,
+      false,
+      true
+    ],
+    "guess": [
+      [
+        "DAISY",
+        "SCROOGE",
+        "DEWEY",
+        "DONALD"
+      ],
+      [
+        "AUNT",
+        "GRANDFATHER",
+        "NEPHEW",
+        "COUSIN"
+      ],
+      [
+        "ALARM",
+        "BIOLOGICAL",
+        "CUCKOO",
+        "MOTHER"
+      ],
+      [
+        "QUIRKY",
+        "KOOKY",
+        "DAFFY",
+        "WACKY"
+      ]
+    ],
+    "actual": [
+      [
+        "AUNT",
+        "NEPHEW",
+        "MOTHER",
+        "COUSIN"
+      ],
+      [
+        "QUIRKY",
+        "KOOKY",
+        "DAFFY",
+        "WACKY"
+      ],
+      [
+        "DAISY",
+        "SCROOGE",
+        "DEWEY",
+        "DONALD"
+      ],
+      [
+        "ALARM",
+        "GRANDFATHER",
+        "BIOLOGICAL",
+        "CUCKOO"
+      ]
+    ]
+  },
+  {
+    "game_id": 50,
+    "num_correct": 2,
+    "per_level": {
+      "yellow": true,
+      "green": false,
+      "blue": true,
+      "purple": false
+    },
+    "per_guess": [
+      false,
+      true,
+      true,
+      false
+    ],
+    "guess": [
+      [
+        "OIL",
+        "DIM",
+        "PEN",
+        "NICK"
+      ],
+      [
+        "FOOT",
+        "MILE",
+        "INCH",
+        "YARD"
+      ],
+      [
+        "SAMOSA",
+        "KATSU",
+        "FALAFEL",
+        "SCHNITZEL"
+      ],
+      [
+        "QUART",
+        "WATERCOLOR",
+        "ACRYLIC",
+        "TEMPERA"
+      ]
+    ],
+    "actual": [
+      [
+        "FOOT",
+        "MILE",
+        "INCH",
+        "YARD"
+      ],
+      [
+        "OIL",
+        "WATERCOLOR",
+        "ACRYLIC",
+        "TEMPERA"
+      ],
+      [
+        "SAMOSA",
+        "KATSU",
+        "FALAFEL",
+        "SCHNITZEL"
+      ],
+      [
+        "DIM",
+        "QUART",
+        "PEN",
+        "NICK"
+      ]
+    ]
+  }
+]

@@ -1,6 +1,7 @@
 import argparse
 import json
 import os
+import time
 from dataclasses import dataclass
 from datetime import datetime
 import numpy as np
@@ -11,6 +12,8 @@ from solver import solve_board
 
 RESULTS_DIR = "results"
 LEVEL_NAMES = ["yellow", "green", "blue", "purple"]
+SOLVE_METHOD = "optimal" # greedy | optimal
+N_GAMES = 500
 
 def get_games(start, end):
     train = data.load_data()['train']
@@ -31,7 +34,7 @@ def main():
     parser.add_argument("--save", action="store_true", help="save results to the results/ folder")
     args = parser.parse_args()
 
-    games = get_games(1,500)
+    games = get_games(1,N_GAMES)
 
     total_categories_correct = 0
     total_games = 0
@@ -42,13 +45,15 @@ def main():
 
     embedder = Embedder()
 
+    start_time = time.perf_counter()
+
     for id, game in games.items():
         board, groups = game
 
         if not board: continue
 
         try:
-            guess = solve_board(board, embedder)
+            guess = solve_board(board, embedder, SOLVE_METHOD)
         except Exception as e:
             games_with_error += 1
             print(f"Skipping game {id}: {type(e).__name__}: {e}\n")
@@ -81,10 +86,16 @@ def main():
 
         print("\n")
 
+    total_time = time.perf_counter() - start_time
+
     summary = {
+        "solve_method": SOLVE_METHOD,
+        "total_time_sec": total_time,
+        "time_per_game_sec": total_time / total_games,
         "games_scored": total_games,
         "games_with_error": games_with_error,
         "category_accuracy": total_categories_correct / (total_games * 4),
+        "average_categories_per_game": total_categories_correct / total_games,
         "full_solves": full_solves,
         "full_solve_rate": full_solves / total_games,
         "per_level_accuracy": {
@@ -92,10 +103,12 @@ def main():
         },
     }
 
-    print("Average categories correct: ", summary["category_accuracy"])
+    print("Category accuracy: ", summary["category_accuracy"])
+    print("Average categories correct per game: ", summary["average_categories_per_game"])
     print("Full solves: ", full_solves, " out of ", total_games)
     print("Per level accuracy: ", summary["per_level_accuracy"])
     print("Games with error: ", games_with_error, " out of ", games_with_error + total_games)
+    print(f"Total time: {total_time:.2f}s ({summary['time_per_game_sec']:.2f}s per game)")
 
     if args.save:
         save_results(game_records, summary)
