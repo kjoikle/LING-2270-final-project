@@ -25,19 +25,30 @@ def get_games(start, end):
     return games
 
 def main():
-    games = get_games(1,10)
+    games = get_games(1,500)
+
+    total_categories_correct = 0
+    total_games = 0
+    games_with_error = 0
 
     embedder = Embedder()
 
     for id, game in games.items():
         board, groups = game
+
+        if not board: continue
+
         try:
             guess = solve_board(board, embedder)
-        except KeyError as e:
-            print(f"Skipping game {id}: {e}\n")
+        except Exception as e:
+            games_with_error += 1
+            print(f"Skipping game {id}: {type(e).__name__}: {e}\n")
             continue
 
         result = get_result(guess, groups)
+
+        total_games += 1
+        total_categories_correct += result.num_correct
 
         print("Game ID: ", id)
         print("Num Correct: ", result.num_correct)
@@ -46,6 +57,9 @@ def main():
         print("ACTUAL: ", groups)
 
         print("\n")
+
+    print("Average categories correct: ", total_categories_correct / (total_games * 4))
+    print("Games with error: ", games_with_error, " out of ", games_with_error + total_games)
 
 @dataclass
 class GameResult:
