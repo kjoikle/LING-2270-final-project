@@ -1,0 +1,17 @@
+{
+  "solve_method": "optimal",
+  "total_time_sec": 341.2149305420462,
+  "time_per_game_sec": 0.8261862724989012,
+  "games_scored": 413,
+  "games_with_error": 59,
+  "category_accuracy": 0.17796610169491525,
+  "average_categories_per_game": 0.711864406779661,
+  "full_solves": 18,
+  "full_solve_rate": 0.043583535108958835,
+  "per_level_accuracy": {
+    "yellow": 0.2687651331719128,
+    "green": 0.2033898305084746,
+    "blue": 0.15012106537530268,
+    "purple": 0.08958837772397095
+  }
+}
