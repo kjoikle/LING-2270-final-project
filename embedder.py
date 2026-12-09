@@ -3,8 +3,7 @@ import os
 import gensim.downloader as api
 from gensim.models import KeyedVectors
 
-MODEL_NAME = "word2vec-google-news-300"
-MODEL_PATH = "./models/word2vec-google-news-300.kv"
+from config import MODEL_NAME, MODEL_PATH
 
 def load_model():
     if os.path.exists(MODEL_PATH):

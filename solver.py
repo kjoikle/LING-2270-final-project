@@ -3,7 +3,7 @@ import numpy as np
 from itertools import combinations
 
 def group_score(group, sim_matrix):
-    """Average pairwise similarity within a group of word indices."""
+    """Average pairwise similarity within a group of word indices"""
     pairs = list(combinations(group, 2))
     return sum(sim_matrix[i][j] for i, j in pairs) / len(pairs)
 
@@ -70,7 +70,7 @@ def solve_board_optimal(board, embedder):
 
 
 def solve_board(board, embedder, method):
-    """Solve the puzzle using method. If method is not one of known options, error"""
+    """Solve the puzzle using method. If method is not one of known options, do nothing"""
     if method == "greedy":
         return solve_board_greedy(board, embedder)
     elif method == "optimal":

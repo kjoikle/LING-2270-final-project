@@ -2,9 +2,9 @@
 
 ### To-do Items / Possible Directions
 
-- different solver algorithms
-  - compare every possible way to choose 4 groups --> slower but may be more accurate
+- different solver algorithms --> done
+  - could try to change objective in optimal solver
 
 - additional embedding methods
 
-- nice data output
+- nice data output --> done ish

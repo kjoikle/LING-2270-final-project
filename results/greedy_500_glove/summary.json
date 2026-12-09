@@ -1,0 +1,17 @@
+{
+  "solve_method": "greedy",
+  "total_time_sec": 1.04157799994573,
+  "time_per_game_sec": 0.002521980629408547,
+  "games_scored": 413,
+  "games_with_error": 59,
+  "category_accuracy": 0.14769975786924938,
+  "average_categories_per_game": 0.5907990314769975,
+  "full_solves": 10,
+  "full_solve_rate": 0.024213075060532687,
+  "per_level_accuracy": {
+    "yellow": 0.2397094430992736,
+    "green": 0.18401937046004843,
+    "blue": 0.10653753026634383,
+    "purple": 0.06053268765133172
+  }
+}

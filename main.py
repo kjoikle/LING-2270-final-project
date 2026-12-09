@@ -10,10 +10,9 @@ import data
 from embedder import Embedder
 from solver import solve_board
 
-RESULTS_DIR = "results"
+from config import SOLVE_METHOD, N_GAMES, RESULTS_DIR
+
 LEVEL_NAMES = ["yellow", "green", "blue", "purple"]
-SOLVE_METHOD = "optimal" # greedy | optimal
-N_GAMES = 500
 
 def get_games(start, end):
     train = data.load_data()['train']
