@@ -21,6 +21,7 @@ class Embedder:
         self.model = load_model()
 
     def embed(self, word: str):
+        # models are case sensitive and may use _ to join words
         for w in (word.lower(), word.capitalize(), word, '_'.join(word.split())):
             if w in self.model: 
                 return self.model[w]
