@@ -15,6 +15,7 @@ from config import SOLVE_METHOD, N_GAMES, RESULTS_DIR
 LEVEL_NAMES = ["yellow", "green", "blue", "purple"]
 
 def get_games(start, end):
+    """ Returns {game_id: (board, groups)} with groups indexed by difficulty level """
     train = data.load_data()['train']
 
     games = {} # id -> (board, word_groups)
@@ -33,6 +34,7 @@ def main():
     parser.add_argument("--save", action="store_true", help="save results to the results/ folder")
     args = parser.parse_args()
 
+    # fetch games
     games = get_games(1,N_GAMES)
 
     total_categories_correct = 0
@@ -46,6 +48,7 @@ def main():
 
     start_time = time.perf_counter()
 
+    # attempt each game
     for id, game in games.items():
         board, groups = game
 
@@ -59,6 +62,7 @@ def main():
             game_records.append({"game_id": id, "error": f"{type(e).__name__}: {e}"})
             continue
 
+        # parse guess to get metrics
         result = get_result(guess, groups)
 
         total_games += 1
@@ -67,6 +71,7 @@ def main():
         for level, correct in enumerate(result.per_level):
             level_correct[level] += correct
 
+        # record attempt
         game_records.append({
             "game_id": id,
             "num_correct": result.num_correct,

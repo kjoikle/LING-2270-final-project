@@ -70,7 +70,7 @@ def solve_board_optimal(board, embedder):
 
 
 def solve_board(board, embedder, method):
-    """Solve the puzzle using method. If method is not one of known options, do nothing"""
+    """Solve the puzzle using method. If method is not one of known options, return None """
     if method == "greedy":
         return solve_board_greedy(board, embedder)
     elif method == "optimal":
