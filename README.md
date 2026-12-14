@@ -9,13 +9,21 @@ Supported embeddings (via gensim): word2vec (Google News), GloVe (Wiki Gigaword)
 
 ## Running
 
+Note: you must use Python 3.13 to be compatible with all of the dependencies.
+You can use the following commands to create a virtual environment for Python 3.13
+
+```bash
+python3.13 -m venv .venv
+source .venv/bin/activate
+```
+
+Then run the following commands to install dependencies and run the program.
+
 ```bash
 pip install -r requirements.txt
 python main.py          # print results to the console
 python main.py --save   # also write games.json + summary.json to results/<timestamp>/
 ```
-
-Note: you must use Python 3.13 to be compatible with all of the dependencies.
 
 The first run downloads the dataset to `data/` and the embedding model to `models/`, which can take a while. Later runs load them from disk.
 
